@@ -1,3 +1,3 @@
-module github.com/CoDe-WiZaDd-18-DOTCOM/GO-explore
+module github.com/CoDe-WiZaDd-18-DOTCOM/rss-agg
 
 go 1.25.5
