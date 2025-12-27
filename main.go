@@ -2,8 +2,13 @@ package main
 
 import (
 	"fmt"
+	"os"
+
+	"github.com/joho/godotenv"
 )
 
 func main(){
-	fmt.Println("hello")
+	godotenv.Load()
+	port:=os.Getenv("PORT")
+	fmt.Println(port)
 }
