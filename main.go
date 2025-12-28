@@ -26,6 +26,12 @@ func main(){
 		MaxAge:           300,
 	}))
 
+	router1:=chi.NewRouter()
+	router1.Get("/health/{id}",returnResponse)
+	router1.Post("/health/post",postResponse)
+
+	router.Mount("/v1",router1)
+
 	srv := &http.Server{
 		Handler: router,
 		Addr: ":"+port,
