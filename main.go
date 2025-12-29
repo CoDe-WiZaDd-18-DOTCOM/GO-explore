@@ -31,6 +31,7 @@ func main(){
 	router1.Post("/health/post",postResponse)
 
 	router.Mount("/v1",router1)
+	router.Use(authMiddleware)
 
 	srv := &http.Server{
 		Handler: router,
